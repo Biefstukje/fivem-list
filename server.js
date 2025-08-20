@@ -10,7 +10,7 @@ app.use(express.static("public"));
 // type "cfx": gebruik de cfx.re/join code (bijv. abcd12)
 // type "ip":  gebruik IP:PORT (bijv. 1.2.3.4:30120)
 const SERVERS = [
-  { id: "hollandia", label: "Hollandia Roleplay", type: "cfx", code: "JOUWCODEHIER" }
+  { id: "hollandia", label: "Hollandia Roleplay", type: "cfx", code: "od6ovj" }
   // Voorbeeld extra server:
   // { id: "testserver", label: "Mijn Testserver", type: "ip", address: "1.2.3.4:30120" },
 ];
@@ -143,4 +143,5 @@ app.get("/api/servers/:id", (req, res) => {
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
   console.log("Open nu: http://localhost:" + PORT);
+
 });
